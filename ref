@@ -25,11 +25,50 @@ while True:
                     coord_ombro_direito_x = coord.x
                     coord_ombro_direito_y = coord.y
                 elif id == 8:
-                    coord_ouvido = coord.x
+                    coord_ouvido_dir_x = coord.x
+                    coord_ouvido_dir_y = coord.y
+                elif id == 10: 
+                    coord_boca_direita_x = coord.x
+                    coord_boca_direita_y = coord.y
+                elif id == 14:
+                    coord_cotovelo_direito_x = coord.x
+                    coord_cotovelo_direito_y = coord.y
+                elif id == 16:
+                    coord_mao_direita_x = coord.x
+                    coord mao_esquerdo_y = coord.y
+                elif id == 28:
+                    coord_pe_direito_x = coord.x
+                    ccoord_pe_direito_y = coord.y
+                elif id == 32:
+                    coord_dedao_direito_x = coord.x
+                    coord_dedado_direito_y = coord.y
+                elif id == 30:
+                    coord_calcanhar_x = coord.x
+                    coord_calcanhar_y = coord.y
+                elif id == 6:
+                    coord_olho_x_externo = coord.x
+                    coord_olho_y_externo = coord.y
+                elif id == 5:
+                    coord_olho_centro_x = coord.x
+                    coord_olho_centro_y = coord.y
                 elif id == 25:
                     coord_joelho_direito_x = coord.x
                     coord_joelho_direito_y = coord.y
-                elif id == 
+                elif id == 4:
+                    coord_olho_interno_x = coord.x
+                    coord_olho_interno_y = coord.y
+                elif id == 18:
+                    coord_mindinho_x = coord.x
+                    coord_mindinho_y = coord.y
+                elif id == 20:
+                    coord_indicador_x = coord.x
+                    coord_indicador_y = coord.y
+                elif id == 22:
+                    coord_polegar_x = coord.x
+                    coord_polegar_y = coord.y
+                elif id == 0:
+                    coord_nariz_x = coord.x
+                    coord_nariz_y = coord.y
                 
             if cv.waitKey(1) == 32:
                 break
